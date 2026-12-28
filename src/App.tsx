@@ -1,6 +1,6 @@
 import { useCallback, useMemo, useRef, useState } from "react";
 import type QRCodeStyling from "qr-code-styling";
-import { ArrowDownToLine, Check, ChevronDown, CircleHelp, Copy, Download, Globe2, ImagePlus, Link2, Mail, MapPin, MessageCircle, Phone, QrCode, RotateCcw, ShieldCheck, Type, Wifi, UserRound } from "lucide-react";
+import { ArrowDownToLine, Check, CircleHelp, Copy, Download, ImagePlus, Link2, Mail, MapPin, MessageCircle, Phone, QrCode, RotateCcw, ShieldCheck, Type, Wifi, UserRound } from "lucide-react";
 import QRPreview from "./components/QRPreview";
 import { buildPayload } from "./utils/qrPayload";
 import type { QRSettings, QRType } from "./types";
